@@ -3,11 +3,9 @@
 3D nnU-Net segmentation of ovarian tumours, evaluated with patient-grouped cross-validation. These results were presented at a conference in 2026; the full project (histotype/FIGO characterisation) remains in progress and unpublished.
 
 ## Results
-- 419 expert-reviewed tumour masks curated
 - Patient-grouped five-fold cross-validation: 270 CT examinations from 242 patients
 - Internal performance: mean Dice 0.854, median Dice 0.904 (IQR 0.830–0.951)
 - 79% of cases achieved Dice ≥ 0.80; 51% achieved Dice ≥ 0.90
-- Mean Dice across histological subgroups ranged from 0.806 to 0.909
 
 Consistent performance across folds and histological subgroups demonstrates segmentation performance under internal cross-validation; generalisation to external cohorts is part of my ongoing work.
 
