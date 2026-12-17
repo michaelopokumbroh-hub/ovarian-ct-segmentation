@@ -22,5 +22,7 @@ No patient data is included in this repository. Data access requires institution
 ## Conference abstract
 Mbroh, M. O., Huang, C.-C., & Shih, C.-T. "Segmentation of ovarian tumors from CT images using a 3D full-resolution residual encoder nnU-Net." Conference abstract O-AI-004, proceedings hosted by Central Taiwan University of Science and Technology (rad.w5.ctust.edu.tw), 2026.
 
+[Conference proceedings (PDF)](https://rad.w5.ctust.edu.tw/var/file/5/1005/img/819/385872705.pdf)
+
 ## Acknowledgements
 This work is conducted under the supervision of Prof. Cheng-Ting Shih, China Medical University, Taiwan.
