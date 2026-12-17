@@ -7,7 +7,7 @@
 - Internal performance: mean Dice 0.854, median Dice 0.904 (IQR 0.830–0.951)
 - 79% of cases achieved Dice ≥ 0.80; 51% achieved Dice ≥ 0.90
 
-Consistent performance across folds and histological subgroups demonstrates segmentation performance under internal cross-validation; generalisation to external cohorts is part of my ongoing work.
+These results describe segmentation performance on a single-centre cohort under patient-grouped internal cross-validation. Generalisation to external cohorts is part of my ongoing work.
 
 ## Methods
 - 3D full-resolution residual-encoder nnU-Net v2
