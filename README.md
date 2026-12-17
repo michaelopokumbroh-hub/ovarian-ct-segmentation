@@ -9,7 +9,7 @@
 - 79% of cases achieved Dice ≥ 0.80; 51% achieved Dice ≥ 0.90
 - Mean Dice across histological subgroups ranged from 0.806 to 0.909
 
-Consistent performance across folds and histological subgroups supports the annotation quality-control workflow; generalisation to external cohorts is part of my ongoing work.
+Consistent performance across folds and histological subgroups demonstrates segmentation performance under internal cross-validation; generalisation to external cohorts is part of my ongoing work.
 
 ## Methods
 - 3D full-resolution residual-encoder nnU-Net v2
